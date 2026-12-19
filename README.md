@@ -15,7 +15,7 @@ Emulador de Sega en el navegador: **Mega Drive / Genesis, Master System, Game Ge
 - **Mega Drive / Genesis**: 68000 + Z80, VDP con shadow/highlight y entrelazado, YM2612 + PSG, SVP (Virtua Racing), SSF, Lock-On, SRAM/EEPROM, multitap Team Player/EA 4-Way/J-Cart, región automática PAL/NTSC/Japón.
 - **Master System**: FM YM2413, mappers Sega/Codemasters/Korean/MSX, paddle, light phaser, Sports Pad y gafas 3D (anaglifo o lado a lado).
 - **Game Gear**: ventana 160×144, estéreo PSG, modo SMS para cartuchos SMS en carcasa Game Gear, EEPROM.
-- **32X**: doble SH-2 con caché real, framebuffer packed/direct/RLE, PWM estéreo. Desde la 1.72 X-Men (proto) es jugable (semántica TRAPA del SH-2 corregida).
+- **32X**: doble SH-2 con caché real, framebuffer packed/direct/RLE, PWM estéreo. Desde la 1.73 X-Men (proto) es jugable (semántica TRAPA del SH-2 corregida).
 - **Mega-CD / Mega-CD 32X**: BIOS HLE propia, CD-DA, PCM, ASIC de rotación/escala, backup RAM en formato Sega `.brm` importable/exportable, cartucho RAM y cambio de disco en caliente para juegos multidisco.
 
 ## Controles
@@ -28,8 +28,8 @@ Emulador de Sega en el navegador: **Mega Drive / Genesis, Master System, Game Ge
 
 - **Biblioteca local con carátulas**: búsqueda, filtro por sistema, colecciones y favoritos. Al jugar se guarda una miniatura del fotograma como carátula; también puedes seleccionar una imagen sidecar (`.png`/`.jpg`/`.webp` con el mismo nombre que la ROM o junto a ella) y esa manda. En horizontal apaisado la biblioteca se oculta para dar el alto al juego: gira a vertical para verla.
 - **Guardado**: SRAM/EEPROM persistente, estados con slots 1–4, rebobinado, runahead opcional y backup RAM Mega-CD `.brm`.
-- **Opciones**: filtros/shaders CRT y LCD con ajustes finos por juego/sistema/global, overclock 68K, trucos Game Genie/PAR, región, mapper/FM SMS, periféricos por puerto. Cada ajuste se aplica al instante y se guarda (auditado en la 1.72).
+- **Opciones**: filtros/shaders CRT y LCD con ajustes finos por juego/sistema/global, overclock 68K, trucos Game Genie/PAR, región, mapper/FM SMS, periféricos por puerto. Cada ajuste se aplica al instante y se guarda (auditado en la 1.73).
 
 ## Versión
 
-La web se actualiza con cada versión de md2win. Versión actual: **1.72** (X-Men proto 32X jugable, web horizontal a alto completo, texto superior con auto-ocultado, ajustes auditados y carátulas en la biblioteca). El documento completo de la versión, con límites honestos e historial, va en el repositorio principal de md2win.
+La web se actualiza con cada versión de md2win. Versión actual: **1.73** (X-Men proto 32X jugable, web horizontal a alto completo, texto superior con auto-ocultado, ajustes auditados y carátulas en la biblioteca). El documento completo de la versión, con límites honestos e historial, va en el repositorio principal de md2win.

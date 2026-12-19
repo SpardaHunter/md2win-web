@@ -15,7 +15,7 @@ Emulador de Sega en el navegador: **Mega Drive / Genesis, Master System, Game Ge
 - **Mega Drive / Genesis**: 68000 + Z80, VDP con shadow/highlight y entrelazado, YM2612 + PSG, SVP (Virtua Racing), SSF, Lock-On, SRAM/EEPROM, multitap Team Player/EA 4-Way/J-Cart, región automática PAL/NTSC/Japón.
 - **Master System**: FM YM2413, mappers Sega/Codemasters/Korean/MSX, paddle, light phaser, Sports Pad y gafas 3D (anaglifo o lado a lado).
 - **Game Gear**: ventana 160×144, estéreo PSG, modo SMS para cartuchos SMS en carcasa Game Gear, EEPROM.
-- **32X**: doble SH-2 con caché real, framebuffer packed/direct/RLE, PWM estéreo. X-Men (proto) es jugable desde la 1.71; Soulstar X llega a gameplay con HUD completo en la 1.76 After Burner Complete muestra el título completo y START/OPTIONS con contorno, y en la 1.77 ya no se congela al pulsar B repetido en movimiento en harness (60 s hasta la fase 2; DIV0 del 68000 corregido). La 1.77 también limpia la intro de Golden Axe II (VDP Mega Drive), la columna izquierda de Castle of Illusion GG y vuelve a cargar estados SMS/Game Gear v5.
+- **32X**: doble SH-2 con caché real, framebuffer packed/direct/RLE, PWM estéreo. X-Men (proto) es jugable desde la 1.71; Soulstar X llega a gameplay con HUD completo en la 1.76 After Burner Complete muestra el título completo y START/OPTIONS con contorno, y en la 1.77 ya no se congela al pulsar B repetido en movimiento en harness (60 s hasta la fase 2; DIV0 del 68000 corregido). La 1.77 también limpia la intro de Golden Axe II (VDP Mega Drive), la columna izquierda de Castle of Illusion GG y vuelve a cargar estados SMS/Game Gear v5. La 1.78 corrige semántica SH-2 (ilegal en delay slot, SCI), límite de sprites SMS/Game Gear, YM2413 y añade interruptor de cartucho RAM Mega-CD (menú Juego / Ajustes web).
 - **Mega-CD / Mega-CD 32X**: BIOS HLE propia, CD-DA, PCM, ASIC de rotación/escala, backup RAM en formato Sega `.brm` importable/exportable, cartucho RAM y cambio de disco en caliente para juegos multidisco.
 
 ## Controles
@@ -32,4 +32,4 @@ Emulador de Sega en el navegador: **Mega Drive / Genesis, Master System, Game Ge
 
 ## Versión
 
-La web se actualiza con cada versión de md2win. Versión actual: **1.76** (SH-2 NEGC con borrow correcto: textura del logo de After Burner Complete y título completo; transparencia Mega Drive por código de color 0: START/OPTIONS con contorno). El documento completo de la versión, con límites honestos e historial, va en el repositorio principal de md2win.
+La web se actualiza con cada versión de md2win. Versión actual: **1.78** (Mega Drive/SVP, SMS/Game Gear con límite de sprites e YM2413, 32X SH-2/SCI y cartucho RAM Mega-CD conmutable; Night Trap con disco erróneo sigue en negro y la BIOS HLE de Mega-CD sigue siendo parcial: no es 100%). El documento completo de la versión, con límites honestos e historial, va en el repositorio principal de md2win.

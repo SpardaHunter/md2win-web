@@ -15,7 +15,7 @@ Emulador de Sega en el navegador: **Mega Drive / Genesis, Master System, Game Ge
 - **Mega Drive / Genesis**: 68000 + Z80, VDP con shadow/highlight y entrelazado, YM2612 + PSG, SVP (Virtua Racing), SSF, Lock-On, SRAM/EEPROM, multitap Team Player/EA 4-Way/J-Cart, región automática PAL/NTSC/Japón.
 - **Master System**: FM YM2413, mappers Sega/Codemasters/Korean/MSX, paddle, light phaser, Sports Pad y gafas 3D (anaglifo o lado a lado).
 - **Game Gear**: ventana 160×144, estéreo PSG, modo SMS para cartuchos SMS en carcasa Game Gear, EEPROM.
-- **32X**: doble SH-2 con caché real, framebuffer packed/direct/RLE, PWM estéreo. X-Men (proto) es jugable desde la 1.71; Soulstar X llega a gameplay con HUD completo y en la 1.76 After Burner Complete muestra el título completo, START/OPTIONS con contorno y gameplay de la fase 1 en harness.
+- **32X**: doble SH-2 con caché real, framebuffer packed/direct/RLE, PWM estéreo. X-Men (proto) es jugable desde la 1.71; Soulstar X llega a gameplay con HUD completo en la 1.76 After Burner Complete muestra el título completo y START/OPTIONS con contorno, y en la 1.77 ya no se congela al pulsar B repetido en movimiento en harness (60 s hasta la fase 2; DIV0 del 68000 corregido). La 1.77 también limpia la intro de Golden Axe II (VDP Mega Drive), la columna izquierda de Castle of Illusion GG y vuelve a cargar estados SMS/Game Gear v5.
 - **Mega-CD / Mega-CD 32X**: BIOS HLE propia, CD-DA, PCM, ASIC de rotación/escala, backup RAM en formato Sega `.brm` importable/exportable, cartucho RAM y cambio de disco en caliente para juegos multidisco.
 
 ## Controles

@@ -15,7 +15,7 @@ Emulador de Sega en el navegador: **Mega Drive / Genesis, Master System, Game Ge
 - **Mega Drive / Genesis**: 68000 + Z80, VDP con shadow/highlight y entrelazado, YM2612 + PSG, SVP (Virtua Racing), SSF, Lock-On, SRAM/EEPROM, multitap Team Player/EA 4-Way/J-Cart, región automática PAL/NTSC/Japón.
 - **Master System**: FM YM2413, mappers Sega/Codemasters/Korean/MSX, paddle, light phaser, Sports Pad y gafas 3D (anaglifo o lado a lado).
 - **Game Gear**: ventana 160×144, estéreo PSG, modo SMS para cartuchos SMS en carcasa Game Gear, EEPROM.
-- **32X**: doble SH-2 con caché real, framebuffer packed/direct/RLE, PWM estéreo. Desde la 1.74 X-Men (proto) es jugable (semántica TRAPA del SH-2 corregida).
+- **32X**: doble SH-2 con caché real, framebuffer packed/direct/RLE, PWM estéreo. X-Men (proto) es jugable desde la 1.71; en la 1.75 Soulstar X llega a gameplay con HUD completo y After Burner Complete al cockpit (título aún con logo/paleta mal, no cerrado).
 - **Mega-CD / Mega-CD 32X**: BIOS HLE propia, CD-DA, PCM, ASIC de rotación/escala, backup RAM en formato Sega `.brm` importable/exportable, cartucho RAM y cambio de disco en caliente para juegos multidisco.
 
 ## Controles
@@ -32,4 +32,4 @@ Emulador de Sega en el navegador: **Mega Drive / Genesis, Master System, Game Ge
 
 ## Versión
 
-La web se actualiza con cada versión de md2win. Versión actual: **1.74** (X-Men proto 32X jugable, web horizontal a alto completo, texto superior con auto-ocultado, ajustes auditados y carátulas en la biblioteca). El documento completo de la versión, con límites honestos e historial, va en el repositorio principal de md2win.
+La web se actualiza con cada versión de md2win. Versión actual: **1.75** (PC SH-2 en delay slot: Soulstar X a gameplay con HUD y After Burner al cockpit, espejo de framebuffer 32X, UBC SH7604, DIV0 68000, Game Gear sin bit2 de error sin cable y estados 32X con framebuffer compuesto). El documento completo de la versión, con límites honestos e historial, va en el repositorio principal de md2win.

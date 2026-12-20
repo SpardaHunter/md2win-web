@@ -32,4 +32,4 @@ Emulador de Sega en el navegador: **Mega Drive / Genesis, Master System, Game Ge
 
 ## Versión
 
-La web se actualiza con cada versión de md2win. Versión actual: **1.79** (comparación Mega-CD HLE y resto de ejes tras la 1.78: caché SAT real y VScroll de 2 celdas en Mega Drive, entre otros frentes con causa probada; Night Trap con disco erróneo sigue en negro y la BIOS HLE de Mega-CD sigue siendo parcial: no es 100%). El documento completo de la versión, con límites honestos e historial, va en el repositorio principal de md2win.
+La web se actualiza con cada versión de md2win. Versión actual: **1.86** (niveles IPRA DMAC/DIVU en 32X, autoplay DRVINIT en Mega-CD HLE y corrección del layout de estado Mega-CD; ojo: un estado Mega-CD guardado con la 1.85 es incompatible, hay que volver a guardar; la BIOS HLE de Mega-CD sigue siendo parcial: no es 100%). El documento completo de la versión, con límites honestos e historial, va en el repositorio principal de md2win.
